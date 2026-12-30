@@ -1,0 +1,19 @@
+Designator,Description,Value,Footprint,Quantity,LCSC Part #,Cost (USD)
+"C1, C4, C5",Capacitor,10uF,0603,3,,Included
+C2,Capacitor,22uF,0603,1,,Included
+C3,Capacitor,100nF,0603,1,,Included
+D1,LED,Red,0603,1,,Included
+D2,LED,Green,0603,1,,Included
+D3,LED,Blue,0603,1,,Included
+J1,USB-C Connector,TYPE-C-31-M-12,HRO_TYPE-C-31-M-12,1,,Included
+"J2, J3",Pin Header 1x20,Conn_01x20_Pin,PinHeader_1x20_P2.54mm_Vertical,2,,Included
+"R1, R2, R3, R4, R5, R6",Resistor,5.1K,0603,6,,Included
+"SW1, SW2",Tactile Switch,TS-1088-AR02016,SW-SMD_L3.9-W3.0-P4.45,2,C720477,Included
+U2,MCU Module,ESP32-S3-WROOM-1,ESP32-S3-WROOM-1,1,,Included
+U3,3.3V LDO Regulator,LD1117S33TR,SOT-223-3_TabPin2,1,,Included
+,,,,,,
+COST SUMMARY,,,,,,
+Board (PCB),,,,,,2.00
+Assembly (incl. parts),,,,,,71.32
+Shipping,,,,,,7.61
+TOTAL,,,,,,80.93
